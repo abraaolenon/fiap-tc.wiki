@@ -6,6 +6,6 @@ Esse repositório é relativo ao Tech Challenge - Turma • 2ADJT
 
 [Event-Storming](https://github.com/abraaolenon/fiap-tc/wiki/Event-Storming)
 
-[Diagrama de Camadas](https://github.com/abraaolenon/fiap-tc/wiki/Diagrama-de-Camadas-%E2%80%90-API-Cartao)
+[Diagrama de Camadas - API Cartao](https://github.com/abraaolenon/fiap-tc/wiki/Diagrama-de-Camadas-%E2%80%90-API-Cartao)
 
 
