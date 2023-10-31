@@ -18,7 +18,7 @@ Dentro de cada versão teremos um camada de controller que irá receber a requis
 Nessa camada também temos um handler que irá gerenciar a exceções de forma devida (ControllerExceptionHandler).
 
 **Camada DTO:**
-Foi adotado o padrão de Data Transfer Object (DTO), com isso será criado um DTO para transferir os dados por entre as camadas. Da camada de Service até a fachada.
+Foi adotado o padrão de Data Transfer Object (DTO), com isso foi criado um DTO para transferir os dados por entre as camadas. Da camada de Service até a fachada.
 
 **Camada CORE:**
 Essa camada tem como objetivo abrigar os Services, Entidades e Repositórios.
