@@ -1,1 +1,1 @@
-![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/6ecbbc9b-cb23-4ffe-b59f-650c6159e7c0)
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/dab2e42b-5b0a-48f9-b88f-d01bcc9536df)
