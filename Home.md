@@ -4,7 +4,7 @@ Esse repositório é relativo ao Tech Challenge - Turma • 2ADJT
 # 1º Tech Challenge - API Cartao
 [Uso do Serviço](https://github.com/abraaolenon/fiap-tc/wiki/Uso-do-Servi%C3%A7o-%E2%80%90-API-Cartao)
 
-[Event-Storming](https://github.com/abraaolenon/fiap-tc/wiki/Event-Storming)
+[Event-Storming](https://github.com/abraaolenon/fiap-tc/wiki/Event-Storming-%E2%80%90-API-Cartao)
 
 [Diagrama de Camadas](https://github.com/abraaolenon/fiap-tc/wiki/Diagrama-de-Camadas-%E2%80%90-API-Cartao)
 
