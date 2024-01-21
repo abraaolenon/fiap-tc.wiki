@@ -8,5 +8,5 @@ Esse repositório é relativo ao Tech Challenge - Turma • 2ADJT
 
 [Diagrama de Camadas](https://github.com/abraaolenon/fiap-tc/wiki/Diagrama-de-Camadas-%E2%80%90-API-Cartao)
 
-# 2º Tech Challenge - API Parquímetro
+# 2º Tech Challenge - API Parquimetro
 [Relatório](https://github.com/abraaolenon/fiap-tc/wiki/Relat%C3%B3rio-%E2%80%90-API-Parquimetro)
