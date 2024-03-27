@@ -61,7 +61,7 @@
 > * Spring Boot 3.1.5
 > * Docker
 > * Java 17
-> * Testes Unitários - JUnit 5
+> * JUnit 5
 > * JaCoCo
 > * SonarLint
 > * Banco H2
