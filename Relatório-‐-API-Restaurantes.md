@@ -62,6 +62,7 @@
 > * Docker
 > * Java 17
 > * Testes Unitários - JUnit 5
+> * JaCoCo
 > * SonarLint
 > * Banco H2
 > * Swagger
