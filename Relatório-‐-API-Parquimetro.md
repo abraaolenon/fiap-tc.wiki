@@ -43,7 +43,7 @@ Deixar de usar o cache, que também está em memória, e passar a usar uma imple
 **ENTREGÁVEIS**
 
    1. Link do Github com código-fonte dos serviços desenvolvidos.
-> **_Resposta: Acesse a pasta “parquimetro” no repositório: https://github.com/abraaolenon/fiap-tc_**
+> **_Resposta: Acesse a pasta “parquimetro” no repositório https://github.com/abraaolenon/fiap-tc_**
 
    2. Documentação técnica (pode ser em JAVADoc, Swagger, etc.).
 > **_Resposta: A documentação se encontra em /swagger-ui/index.html._**
@@ -60,13 +60,3 @@ Deixar de usar o cache, que também está em memória, e passar a usar uma imple
 > * Banco H2
 > * Cache
 > * Swagger
-
-
-
-
-
-
-
-
-
-
