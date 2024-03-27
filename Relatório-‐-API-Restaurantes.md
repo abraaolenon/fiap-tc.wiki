@@ -49,7 +49,7 @@
    1. Link do Github com código-fonte dos serviços desenvolvidos.
 > **_Resposta: Acesse a pasta “restaurante” no repositório https://github.com/abraaolenon/fiap-tc_**
 
-   2. Documentação técnica (pode ser em JAVADoc, Swagger, etc.).
+   2. Documentação técnica.
 > **_Resposta: A documentação do Swagger está disponível em https://fiap-tc-iii.onrender.com/swagger-ui/index.html._**
 
 
