@@ -50,7 +50,7 @@
 > **_Resposta: Acesse a pasta “restaurante” no repositório https://github.com/abraaolenon/fiap-tc_**
 
    2. Documentação técnica (pode ser em JAVADoc, Swagger, etc.).
-> **_Resposta: A documentação do Swagger está disponível em ["fiap-tc-iii.onrender.com/swagger-ui"](https://fiap-tc-iii.onrender.com/swagger-ui/index.html)._**
+> **_Resposta: A documentação do Swagger está disponível em https://fiap-tc-iii.onrender.com/swagger-ui/index.html._**
 
 
 ![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/fc97020b-f4ff-4e39-8ffa-1237c3895b94)
