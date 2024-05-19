@@ -33,3 +33,4 @@
 > * Banco H2
 > * Swagger
 > * Lombok
+> * SonarLint
