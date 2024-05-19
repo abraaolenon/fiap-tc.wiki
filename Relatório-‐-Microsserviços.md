@@ -1,0 +1,35 @@
+**OBJETIVO DO TECH CHALLENGE**
+
+   O objetivo é criar um sistema modular onde cada microsserviço desempenha um papel no gerenciamento de pedidos. Este sistema não apenas facilitará a gestão eficiente de pedidos, mas também servirá como um exemplo prático do uso de tecnologias de ponta em um cenário realista de desenvolvimento de software.
+        
+**Descrição Funcional e Técnica**
+
+1. **Microsserviço de Gerenciamento de Clientes:** Este serviço será responsável por todas as operações relacionadas aos clientes, incluindo a criação, leitura, atualização e exclusão de registros de clientes (CRUD).
+
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/452f25b5-0b5c-4558-841d-2e91fe91dfb5)
+
+
+
+2. **Microsserviço de Catálogo de Produtos:**  Este microsserviço gerenciará o catálogo de produtos, incluindo informações detalhadas dos produtos e o controle de estoque. Uma característica chave será a funcionalidade de carga de produtos, permitindo a importação em massa de informações de produtos para o sistema. Esta funcionalidade específica permitirá a importação em massa de dados de produtos, incluindo descrições, preços e quantidades em estoque.
+
+3. **Microsserviço de Gestão de Pedidos:**  Centralizará o processamento de todos os pedidos, desde a criação até a conclusão. Isso inclui receber pedidos dos clientes, processar pagamentos (se aplicável), e coordenar com o microsserviço de logística de entrega para garantir a entrega eficiente dos produtos.
+
+4. **Microsserviço de Logística de Entrega:**  Este serviço cuidará de toda a logística relacionada à entrega de pedidos, desde a atribuição de entregadores até o rastreamento das entregas em tempo real. A função inclui calcular as rotas mais eficientes, estimar tempos de entrega e fornecer atualizações de status aos clientes.
+
+
+**ENTREGÁVEIS**
+
+   1. Link do Github com código-fonte dos serviços desenvolvidos.
+> **_Resposta: Acesse a pasta no repositório https://github.com/abraaolenon/fiap-tc_**
+
+   2. Documentação técnica.
+> **_Resposta: A documentação do Swagger está disponível em cada microsserviço no endpoint http://localhost:8080/swagger-ui/index.html._**
+
+
+>
+> _API criada com:_
+> * Spring Boot 3.1.5
+> * Java 17
+> * Banco H2
+> * Swagger
+> * Lombok
