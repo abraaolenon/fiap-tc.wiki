@@ -28,6 +28,9 @@ O batch irá realizar o carregamento dos dados que estão no csv "src/main/resou
 
 3. **Microsserviço de Gestão de Pedidos:**  Centralizará o processamento de todos os pedidos, desde a criação até a conclusão. Isso inclui receber pedidos dos clientes, processar pagamentos (se aplicável), e coordenar com o microsserviço de logística de entrega para garantir a entrega eficiente dos produtos.
 
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/dc44ef1d-9055-43cd-8241-3e73141c4c78)
+
+
 4. **Microsserviço de Logística de Entrega:**  Este serviço cuidará de toda a logística relacionada à entrega de pedidos, desde a atribuição de entregadores até o rastreamento das entregas em tempo real. A função inclui calcular as rotas mais eficientes, estimar tempos de entrega e fornecer atualizações de status aos clientes.
 
 ![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/6d471494-db32-44fe-a6d2-274276063e94)
