@@ -54,6 +54,7 @@ O batch irá realizar o carregamento dos dados que estão no csv "src/main/resou
 >
 > _API criada com:_
 > * Spring Boot 3.1.5
+> * Spring Batch
 > * Java 17
 > * Banco H2
 > * Swagger
