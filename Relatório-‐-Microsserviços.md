@@ -37,7 +37,12 @@ O batch irá realizar o carregamento dos dados que estão no csv "src/main/resou
 **ENTREGÁVEIS**
 
    1. Link do Github com código-fonte dos serviços desenvolvidos.
-> **_Resposta: Acesse a pasta no repositório https://github.com/abraaolenon/fiap-tc_**
+> **_Resposta: Acesse as pastas no repositório https://github.com/abraaolenon/fiap-tc_**
+> * 1.1. Microsserviço de Gerenciamento de Clientes: /clientes.
+> * 1.2. Microsserviço de Catálogo de Produtos: /produto.
+> * 1.3. Microsserviço de Gestão de Pedidos: /pedido. 
+> * 1.4. Microsserviço de Logística de Entrega: /entrega.
+
 
    2. Documentação técnica.
 > **_Resposta: A documentação do Swagger está disponível em cada microsserviço no endpoint http://localhost:8080/swagger-ui/index.html._**
