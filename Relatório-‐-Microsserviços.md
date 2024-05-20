@@ -12,6 +12,20 @@
 
 2. **Microsserviço de Catálogo de Produtos:**  Este microsserviço gerenciará o catálogo de produtos, incluindo informações detalhadas dos produtos e o controle de estoque. Uma característica chave será a funcionalidade de carga de produtos, permitindo a importação em massa de informações de produtos para o sistema. Esta funcionalidade específica permitirá a importação em massa de dados de produtos, incluindo descrições, preços e quantidades em estoque.
 
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/a2905dfa-5947-4295-ab52-6142d2e135bb)
+
+A funcionalidade de carga de produtos (csv-job) executa automaticamente ao iniciar o batch:
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/f0315e9a-4f28-42a9-91af-6778dd153564)
+
+E também é possível executar manualmente ao realizar a chamada no recurso:
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/e2fa3eb6-c918-48af-8746-9d09db3187ce)
+
+O batch irá realizar o carregamento dos dados que estão no csv "src/main/resources/produtos.csv"
+
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/c5cbb9c5-422e-477b-b6e5-0fbfe170f7a7)
+
+
+
 3. **Microsserviço de Gestão de Pedidos:**  Centralizará o processamento de todos os pedidos, desde a criação até a conclusão. Isso inclui receber pedidos dos clientes, processar pagamentos (se aplicável), e coordenar com o microsserviço de logística de entrega para garantir a entrega eficiente dos produtos.
 
 4. **Microsserviço de Logística de Entrega:**  Este serviço cuidará de toda a logística relacionada à entrega de pedidos, desde a atribuição de entregadores até o rastreamento das entregas em tempo real. A função inclui calcular as rotas mais eficientes, estimar tempos de entrega e fornecer atualizações de status aos clientes.
