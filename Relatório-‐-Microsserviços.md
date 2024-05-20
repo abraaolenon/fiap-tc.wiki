@@ -16,6 +16,9 @@
 
 4. **Microsserviço de Logística de Entrega:**  Este serviço cuidará de toda a logística relacionada à entrega de pedidos, desde a atribuição de entregadores até o rastreamento das entregas em tempo real. A função inclui calcular as rotas mais eficientes, estimar tempos de entrega e fornecer atualizações de status aos clientes.
 
+![image](https://github.com/abraaolenon/fiap-tc/assets/20337844/6d471494-db32-44fe-a6d2-274276063e94)
+
+
 
 **ENTREGÁVEIS**
 
