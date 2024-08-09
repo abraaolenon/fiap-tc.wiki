@@ -9,7 +9,7 @@ proporcionando uma experiência de pagamento segura e confiável.
 
 **ENTREGÁVEIS**
 
-   1. Link do Github com código-fonte dos serviços desenvolvidos.
+   1. Link do Github com código-fonte dos serviço desenvolvido.
 > **_Resposta: Acesse a pasta cartao-hack no repositório https://github.com/abraaolenon/fiap-tc_**
 
 
