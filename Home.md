@@ -21,7 +21,7 @@ Esse repositório é relativo ao Tech Challenge - Turma • 2ADJT
 # V Tech Challenge - E-commerce
 [Relatório](https://github.com/abraaolenon/fiap-tc/wiki/Relat%C3%B3rio-%E2%80%90-E%E2%80%90commerce)
 
-# Hackaton - Processamento de Cartão de Crédito
+# Hackathon - Processamento de Cartão de Crédito
 [Relatório](https://github.com/abraaolenon/fiap-tc/wiki/Relat%C3%B3rio-%E2%80%90-Processamento-de-Cart%C3%A3o-de-Cr%C3%A9dito)
 
 
